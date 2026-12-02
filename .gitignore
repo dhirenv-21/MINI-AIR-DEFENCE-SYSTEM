@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# YOLO weights (downloaded automatically by ultralytics)
+*.pt
+
+# Images captured at runtime
+captures/
+target_*.jpg
+manual_*.jpg
+
+# Ultralytics output
+runs/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
